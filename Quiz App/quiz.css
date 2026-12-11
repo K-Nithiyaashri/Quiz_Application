@@ -1,0 +1,58 @@
+h1{
+    font-style:oblique;
+    font-weight: bolder;
+    color:blueviolet;
+    background-color:yellowgreen;
+    padding:10px;
+    margin: 20px;
+    text-align: center;
+    
+    
+}
+#nextbtn{
+    padding: 10px;
+    display:block;
+    margin: 20px auto;
+    
+    font-weight: bold;
+    color: rgb(152, 16, 122);
+    background-color: cadetblue;
+    
+
+}
+h2{
+    font-weight: bold;
+    font-style: italic;
+    background-color: turquoise;
+    display:inline;
+
+
+}
+div,button{
+    padding:2px;
+    color: deeppink;
+    display:inline-block;
+
+}
+@media screen and (max-width: 768px){
+
+    #question{
+        width:90%;
+        font-size:20px;
+    }
+
+    #options{
+        width:90%;
+    }
+
+    button{
+        width:80%;
+        font-size:18px;
+    }
+}
+
+
+
+
+
+
